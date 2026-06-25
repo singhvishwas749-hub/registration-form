@@ -20,17 +20,6 @@ window.onload = function () {
 
   
 };
-
-
-
-
-
-
-
-
-
-
-
 myForm.addEventListener("submit",(e)=>{
   e.preventDefault();
 
@@ -88,5 +77,18 @@ myForm.addEventListener("submit",(e)=>{
   alert("Form Submitted & Saved Successfully");
   myForm.reset();
 });
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
